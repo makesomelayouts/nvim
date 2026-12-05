@@ -12,6 +12,28 @@ return {
           explorer = {
             layout = { preset = "default", preview = true },
             jump = { close = true },
+            win = {
+              list = {
+                keys = {
+                  ["<C-l>"] = "nop",
+                  ["<C-h>"] = "nop",
+                  ["<C-j>"] = function()
+                    vim.cmd([[normal! 5j]])
+                  end,
+                  ["<C-k>"] = function()
+                    vim.cmd([[normal! 5k]])
+                  end,
+                },
+              },
+              input = {
+                keys = {
+                  ["<C-l>"] = "nop",
+                  ["<C-h>"] = "nop",
+                  ["<C-j>"] = "list_down",
+                  ["<C-k>"] = "list_up",
+                },
+              },
+            },
           },
         },
         win = {
